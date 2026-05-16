@@ -1,0 +1,43 @@
+body{
+    font-family: Arial;
+}
+.container{
+    text-align: center;
+    border: 1px solid rgb(200, 200, 200);
+    width: 400px;
+    margin: 0 auto;
+    padding: 10px 20px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+img{
+    width: 250px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-top: 5px;
+}
+.song{
+    font-size: 25px;
+    font-weight: 700;
+}
+.artist{
+    font-size: 14px;
+    color: rgb(96, 96, 96);
+}
+.controls{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+       
+}
+.prev,.next,.play{
+cursor: pointer;
+outline: none;
+background: none;
+border: none;
+font-size: 15px;
+transition: transform 0.2s ease;
+}
+.prev:hover ,.next:hover,.play:hover{
+    transform: scale(1.2);
+}
